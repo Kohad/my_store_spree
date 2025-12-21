@@ -38,6 +38,13 @@ Rails.application.routes.draw do
       )
     end
   end
+
+  Spree::Core::Engine.add_routes do
+    namespace :admin do
+      resource :bulk_discount, only: [:edit, :update]
+    end
+  end
+  
   devise_for :admin_users, class_name: "Spree::AdminUser"
   devise_for :users, class_name: "Spree::User"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
