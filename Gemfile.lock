@@ -144,7 +144,7 @@ GEM
     bootstrap (4.6.2.1)
       autoprefixer-rails (>= 9.1.0)
       popper_js (>= 1.16.1, < 2)
-    brakeman (7.1.1)
+    brakeman (7.1.2)
       racc
     breadcrumbs_on_rails (4.1.0)
       railties (>= 5.0)
