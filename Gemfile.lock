@@ -730,7 +730,7 @@ GEM
       tailwindcss-rails
       tailwindcss-ruby
       turbo-rails
-    sqlite3 (2.8.1-x86_64-linux-gnu)
+    sqlite3 (2.9.0-x86_64-linux-gnu)
     sshkit (1.25.0)
       base64
       logger
